@@ -30,3 +30,4 @@ Answers to the above:
                                           6	Land	    14
 5) what is the most reprinted card - Swamp is the most reprinted card in Alpha with 96 reprints.
 # git_practice
+# ColmarAcademy
